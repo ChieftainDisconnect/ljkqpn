@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Core engine is pure standard library (fast native pcap/pcapng reader).
+# scapy is only a fallback for exotic link types.
+pillow>=10.0.0     # GUI only
